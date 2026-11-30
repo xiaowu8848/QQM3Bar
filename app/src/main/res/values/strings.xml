@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QQ M3 Bar</string>
+    <string name="module_description">把 QQ 底部导航栏替换为 Material Design 3（M3）样式的导航栏。支持动态取色、激活指示器（active indicator）、图标与标签取自 QQ 原生底栏。</string>
+    <string-array name="xposed_scope">
+        <item>com.tencent.mobileqq</item>
+        <item>com.tencent.tim</item>
+    </string-array>
+</resources>
